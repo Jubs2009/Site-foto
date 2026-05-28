@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    body {
+    background: #f5f5f5;
+    height: 100vh;
+    }
+    
+    .container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    }
+    
+    
+    
+    .sidebar {
+    width: 22%;
+    background: white;
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    }
+    
+    .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    }
+    
+    .sidebar h2 {
+    margin-bottom: 30px;
+    color: #333;
+    }
+    
+    nav ul {
+    list-style: none;
+    text-align: center;
+    }
+    
+    nav ul li {
+    margin: 18px 0;
+    }
+    
+    nav ul li a {
+    text-decoration: none;
+    color: #666;
+    font-size: 15px;
+    transition: 0.3s;
+    }
+    
+    nav ul li a:hover {
+    color: #000;
+    }
+    
+    .newsletter {
+    width: 100%;
+    }
+    
+    .newsletter h4 {
+    margin-bottom: 12px;
+    color: #555;
+    }
+    
+    .input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+    }
+    
+    .input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    }
+    
+    .input-box i {
+    color: #999;
+    }
+    
+    
+    
+    .image-section {
+    width: 43%;
+    background-image: url('https://preview.colorlib.com/theme/louie/images/author.jpg');
+    background-size: cover;
+    background-position: center;
+    }
+    
+    
+    
+    .content {
+    width: 35%;
+    background: white;
+    padding: 80px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    }
+    
+    .hello {
+    color: #999;
+    margin-bottom: 10px;
+    font-size: 18px;
+    }
+    
+    .content h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    color: #333;
+    margin-bottom: 30px;
+    }
+    
+    .content h1 span {
+    color: #d6c16d;
+    }
+    
+    .description {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    }
+    
+    .signature {
+    font-family: cursive;
+    margin-bottom: 30px;
+    color: #555;
+    }
+    
+    .socials {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    color: #555;
+    }
+    
+    .socials i {
+    cursor: pointer;
+    transition: 0.3s;
+    }
+    
+    .socials i:hover {
+    color: #000;
+    }
+    
+   
+    
+    @media(max-width: 1000px) {
+    
+    .container {
+    flex-direction: column;
+    height: auto;
+    }
+    
+    .sidebar,
+    .image-section,
+    .content {
+    width: 100%;
+    }
+    
+    .image-section {
+    height: 400px;
+    }
+    
+    .content {
+    padding: 50px 30px;
+    }
+    
+    .content h1 {
+    font-size: 38px;
+    }
+    }
+
+    
+
+.instagram-section {
+    margin-left: 22%;
+    padding: 60px 40px;
+    background: #fff;
+    }
+    
+    .instagram-section h3 {
+    text-align: center;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 40px;
+    color: #444;
+    }
+    
+    .instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    }
+    
+    .instagram-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    }
+    
+    /* FOOTER */
+    
+    .footer {
+    margin-left: 22%;
+    background: #2f2f38;
+    color: white;
+    padding: 60px 50px 30px;
+    }
+    
+    .footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+    }
+    
+    .footer-box {
+    flex: 1;
+    min-width: 250px;
+    }
+    
+    .footer-box h4 {
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    font-size: 15px;
+    }
+    
+    
+    
+    .recent-photos {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 5px;
+    }
+    
+    .recent-photos img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    }
+    
+   
+    
+    .archives {
+    list-style: none;
+    }
+    
+    .archives li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #d1d1d1;
+    border-bottom: 1px solid #444;
+    padding-bottom: 8px;
+    }
+    
+   
+    
+    .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #d1d1d1;
+    }
+    
+    .contact-item i {
+    margin-top: 5px;
+    }
+    
+    
+    
+    .copyright {
+    text-align: center;
+    margin-top: 50px;
+    color: #bbb;
+    font-size: 14px;
+    }
+    
+    
+    
+    @media(max-width: 1000px) {
+    
+    .instagram-section,
+    .footer {
+    margin-left: 0;
+    }
+    
+    .instagram-grid {
+    grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-content {
+    flex-direction: column;
+    }
+    
+    }
+    
+    
